@@ -1,18 +1,8 @@
 {
     "version":  2,
-    "generatedAt":  "2026-11-28T23:42:32.9546141+08:00",
+    "generatedAt":  "2026-12-01T19:42:44.1370748+09:00",
     "baseUrl":  "",
     "items":  [
-                  {
-                      "key":  "12f107923e46b21c",
-                      "title":  "FUTURE DOMINATORS",
-                      "artist":  "DJ SHARPNEL",
-                      "songId":  9000,
-                      "revision":  1,
-                      "sha256":  "88cb9a1182a75b3fac038653433069b23a875fddfec140d52de07c892e8e8178",
-                      "size":  8929370,
-                      "url":  "charts/88cb9a1182a7_9000_FUTURE_DOMINATORS.zip",
-                      "addedAt":  "2026-11-28T23:42:32.9433810+08:00"
-                  }
+
               ]
 }
